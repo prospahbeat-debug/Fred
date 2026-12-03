@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartBuild | Pro Building Tools &amp; Hardware</title>
+  <meta name="description" content="Heavy-duty power tools, hand tools, safety gear, and measuring equipment built for the jobsite.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      
+           <img src="images/logo.png" alt="SmartBuild" height="36"> 
+      <a href="index.html" class="logo"><span></span></a>
+      
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop Tools</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Jobsite Ready Gear</p>
+          <h1>Heavy-duty tools built for hard work.</h1>
+          <p class="lead">Contractor-grade power tools, precision hand tools, and safety equipment engineered to outlast the toughest projects.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Shop All Tools</a>
+            <a href="#featured" class="btn btn-ghost">Top Sellers</a>
+          </div>
+        </div>
+
+        
+        <div class="hero-art">
+           <img src="images/tools.jpg" alt="Workshop tools on workbench" class="hero-img" > 
+           
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>Free Jobsite Delivery</strong><span>On orders over $100</span></div>
+        <div><strong>2-Year Pro Warranty</strong><span>Hassle-free tool replacement</span></div>
+        <div><strong>Contractor Grade</strong><span>Tested for daily heavy use</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bestselling Tools</h2>
+          <a href="shop.html" class="link">View full catalog &rarr;</a>
+        </div>
+        <!-- Product cards (with images) are injected here automatically by js/home.js -->
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by Department</h2>
+        </div>
+        <!-- Category tiles are injected here automatically by js/home.js -->
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section> 
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About Us</h2>
+        <p>SmartBuild started at a local lumberyard with one mission: supply tradespeople and DIY builders with reliable tools that never quit mid-job. Every hammer, drill, and level we stock is field-tested for durability and precision.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> SmartBuild Tool Supply. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your Toolbox Cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">&#10005;</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
