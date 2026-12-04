@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartBuild — your modern digital building materials store in Ghana.">
+  <title>SmartBuild | Modern Digital Building Store</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">smart<span>build</span><small>MODERN DIGITAL BUILDING STORE</small></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop materials</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open shopping cart">Cart <span class="badge" data-cart-count>0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">BUILD SMART. BUILD STRONG.</p>
+          <h1>Everything you need to <span>build better.</span></h1>
+          <p class="lead">Shop quality cement, roofing sheets, steel, plumbing and electrical supplies — all in one convenient place.</p>
+          <div class="hero-actions">
+            <a class="btn" href="shop.html">Explore products <span>→</span></a>
+            <a class="btn btn-ghost" href="#featured">Popular materials</a>
+          </div>
+          <div class="hero-trust"><span>✓ Quality materials</span><span>✓ Convenient ordering</span><span>✓ Ghana cedi pricing</span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of building materials">
+          <div class="hero-panel"><span class="panel-tag">SMART CHOICE</span><div class="building-icon">▥</div><strong>Build your vision.</strong><small>One material at a time.</small></div>
+          <div class="hero-stamp">STRONG<br>FOUNDATIONS</div>
+          <div class="hero-orbit"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><span class="perk-icon">◆</span><strong>Quality products</strong><small>Materials for every project</small></div>
+        <div><span class="perk-icon">▣</span><strong>Easy shopping</strong><small>Browse from anywhere</small></div>
+        <div><span class="perk-icon">₵</span><strong>Prices in Ghana cedis</strong><small>Clear, local pricing</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head"><div><p class="eyebrow">CUSTOMER FAVOURITES</p><h2>Popular building materials</h2></div><a class="link" href="shop.html">View all products →</a></div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head"><div><p class="eyebrow">FIND WHAT YOU NEED</p><h2>Shop by category</h2></div></div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about">
+        <p class="eyebrow">ABOUT SMARTBUILD</p>
+        <h2>Your building project starts here.</h2>
+        <p>SmartBuild is a modern digital building store concept designed to make finding essential construction materials easier. Explore a practical range of products for home improvement, renovation and construction projects.</p>
+        <a class="btn" href="shop.html">Start shopping</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="logo" href="index.html">smart<span>build</span></a><p>© <span id="year"></span> SmartBuild. Modern Digital Building Store.</p></div></footer>
+
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" aria-label="Shopping cart" aria-modal="true" role="dialog">
+    <div class="cart-head"><div><p class="eyebrow">YOUR ORDER</p><h2>Shopping cart</h2></div><button class="icon-btn" data-cart-close aria-label="Close cart">✕</button></div>
+    <ul class="cart-items" data-cart-items></ul>
+    <div class="cart-bottom"><div class="cart-total"><span>Subtotal</span><strong data-cart-total>GH₵0.00</strong></div><p class="cart-note">Delivery charges, if applicable, are calculated separately.</p><button class="btn btn-block" data-checkout>Continue checkout</button></div>
+  </aside>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

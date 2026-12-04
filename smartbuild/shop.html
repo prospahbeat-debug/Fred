@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse building materials at SmartBuild, Ghana.">
+  <title>Shop Materials | SmartBuild</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">smart<span>build</span><small>MODERN DIGITAL BUILDING STORE</small></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links"><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop materials</a><a href="index.html#about">About</a></nav>
+      <button class="cart-btn" data-cart-open aria-label="Open shopping cart">Cart <span class="badge" data-cart-count>0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head"><div class="container"><p class="eyebrow">SMARTBUILD PRODUCT CATALOGUE</p><h1>Find the right materials.</h1><p class="lead">Browse our building and construction essentials.</p></div></section>
+    <section class="section shop-section">
+      <div class="container">
+        <div class="toolbar"><div class="chips" id="filters" aria-label="Filter by category"></div><div class="toolbar-right"><input type="search" id="search" placeholder="Search materials..." aria-label="Search materials"><select id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name">Name A–Z</option></select></div></div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="grid" id="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="logo" href="index.html">smart<span>build</span></a><p>© <span id="year"></span> SmartBuild. Modern Digital Building Store.</p></div></footer>
+
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" aria-label="Shopping cart" aria-modal="true" role="dialog">
+    <div class="cart-head"><div><p class="eyebrow">YOUR ORDER</p><h2>Shopping cart</h2></div><button class="icon-btn" data-cart-close aria-label="Close cart">✕</button></div>
+    <ul class="cart-items" data-cart-items></ul>
+    <div class="cart-bottom"><div class="cart-total"><span>Subtotal</span><strong data-cart-total>GH₵0.00</strong></div><p class="cart-note">Delivery charges, if applicable, are calculated separately.</p><button class="btn btn-block" data-checkout>Continue checkout</button></div>
+  </aside>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
